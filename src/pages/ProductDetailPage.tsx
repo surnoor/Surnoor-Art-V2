@@ -294,7 +294,7 @@ export default function ProductDetailPage({ productId }: { productId: string }) 
         {/* Main product area */}
         <div className="swiss-grid items-start mb-24">
           {/* Image gallery — full width */}
-          <div className="col-span-12 flex flex-col-reverse lg:flex-row gap-4">
+          <div className="col-span-full lg:col-span-7 flex flex-col-reverse lg:flex-row gap-4">
             {/* Thumbnails */}
             {images.length > 1 && (
               <div className="flex flex-row lg:flex-col gap-2 overflow-x-auto lg:overflow-y-auto">
@@ -352,7 +352,7 @@ export default function ProductDetailPage({ productId }: { productId: string }) 
 
 
           {/* Product details — underneath, left aligned */}
-          <div className="col-span-12 flex flex-col">
+          <div className="col-span-full lg:col-span-5 flex flex-col">
             {isSold && (
               <div className="flex items-center gap-2 mb-4">
                 <span className="w-2 h-2 rounded-full bg-red-500 flex-shrink-0" />
