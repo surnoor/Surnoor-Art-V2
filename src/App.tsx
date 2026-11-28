@@ -1367,6 +1367,13 @@ function Footer() {
             Payment and Shipping
           </Link>
           <Link
+            href="/payment-and-shipping#refund-policy"
+            className="hover:text-primary transition-colors"
+            data-testid="footer-refund-policy"
+          >
+            Refund Policy
+          </Link>
+          <Link
             href="/contact"
             className="text-muted-foreground hover:text-foreground transition-colors"
           >

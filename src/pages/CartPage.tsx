@@ -174,6 +174,16 @@ export default function CartPage() {
                 >
                   {checkoutLoading ? "Redirecting…" : "Proceed to Checkout"}
                 </button>
+
+                <p className="text-[11px] text-muted-foreground leading-relaxed text-center pt-1">
+                  14-day returns on original works and prints.{" "}
+                  <Link
+                    href="/payment-and-shipping#refund-policy"
+                    className="underline underline-offset-2 text-foreground hover:opacity-70 transition-opacity"
+                  >
+                    Refund policy
+                  </Link>
+                </p>
                 
                 <div className="flex flex-col items-center gap-4 mt-6">
                   <PaymentLogos className="scale-90 origin-center" />

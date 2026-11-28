@@ -492,9 +492,9 @@ export default function ProductDetailPage({ productId }: { productId: string }) 
               </Accordion>
               <Accordion title="Return & Refund Policy">
                 <p>
-                  Original works and prints are final sale. If your order arrives damaged, please
-                  contact <a href="mailto:surnoorsingh@gmail.com" className="underline underline-offset-2">surnoorsingh@gmail.com</a> within
-                  7 days of receipt with photographs and we will make it right.
+                  Original works and prints can be returned within 14 days of delivery in their original condition and packaging for a full refund, including shipping costs, GST, and any import duties. If your piece arrives damaged, email{" "}
+                  <a href="mailto:surnoorsingh@gmail.com" className="underline underline-offset-2">surnoorsingh@gmail.com</a> within 7 days with photos and we'll replace it or refund you in full.{" "}
+                  <Link href="/payment-and-shipping#refund-policy" className="underline underline-offset-2">Full policy</Link>.
                 </p>
               </Accordion>
             </div>
