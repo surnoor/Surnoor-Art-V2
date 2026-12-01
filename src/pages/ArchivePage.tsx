@@ -873,7 +873,7 @@ export default function ArchivePage() {
   const [selectedSeries, setSelectedSeries] = useState(() => new URLSearchParams(window.location.search).get('series') || "All");
   const [selectedCategory, setSelectedCategory] = useState(() => new URLSearchParams(window.location.search).get('category') || "All");
   const [lightboxRecord, setLightboxRecord] = useState<ArchiveRecord | null>(null);
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sidebarOpen, setSidebarOpen] = useState(false);
   const [isAnimatingLoader, setIsAnimatingLoader] = useState(loading);
   const [visibleCount, setVisibleCount] = useState(20);
 
@@ -1014,14 +1014,22 @@ export default function ArchivePage() {
         <p className="text-xs tracking-[0.2em] uppercase text-muted-foreground">
           Filters
         </p>
-        {activeFilterCount > 0 && (
+        <div className="flex items-center gap-4">
+          {activeFilterCount > 0 && (
+            <button
+              onClick={clearAll}
+              className="text-xs text-primary hover:opacity-70 transition-opacity"
+            >
+              Clear all
+            </button>
+          )}
           <button
-            onClick={clearAll}
-            className="text-xs text-primary hover:opacity-70 transition-opacity"
+            onClick={() => setSidebarOpen(false)}
+            className="md:hidden text-xs lowercase text-muted-foreground hover:text-foreground transition-colors"
           >
-            Clear all
+            close
           </button>
-        )}
+        </div>
       </div>
 
       {filters.years.length > 0 && (
